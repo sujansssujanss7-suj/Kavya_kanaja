@@ -1,0 +1,828 @@
+[
+  {
+    "title": "Kannada Nadu",
+    "poet": "Kuvempu",
+    "poem": "ಎಲ್ಲಾದರು ಇರು ಎಂತಾದರು ಇರು...\nಎಂದೆಂದಿಗೂ ನೀ ಕನ್ನಡವಾಗಿರು",
+    "meaning": "Live anywhere, but never forget your roots. Always be a Kannadiga.",
+    "bhavartha": "This poem is a powerful call to linguistic pride and identity. Kuvempu emphasizes that no matter where one goes or what one achieves, the core identity of being a Kannadiga should remain intact.",
+    "audio": "kuvempu.mp3",
+    "era": "Modern",
+    "category": "Patriotic",
+    "wordMeanings": {
+      "ಎಲ್ಲಾದರು": "Anywhere",
+      "ಎಂತಾದರು": "However you are",
+      "ಎಂದೆಂದಿಗೂ": "Forever"
+    }
+  },
+  {
+    "title": "Bharatha Bhoomi",
+    "poet": "Da Ra Bendre",
+    "poem": "ಭಾರತ ಭೂಮಿ ನನ್ನ ತಾಯಿ...\nನಾನು ಅವಳ ಮುದ್ದಿನ ಕೂಸು",
+    "meaning": "India is our motherland, and I am her beloved child.",
+    "bhavartha": "A beautiful expression of patriotism and devotion to the motherland. Bendre uses the metaphor of a mother and child to describe the relationship between a citizen and their country.",
+    "audio": "bendre.mp3",
+    "era": "Navodaya",
+    "category": "Patriotic",
+    "wordMeanings": {
+      "ಭೂಮಿ": "Earth/Land",
+      "ತಾಯಿ": "Mother",
+      "ಮುದ್ದಿನ": "Beloved",
+      "ಕೂಸು": "Child"
+    }
+  },
+  {
+    "title": "Kurigalu Saar Kurigalu",
+    "poet": "K. S. Nissar Ahmed",
+    "poem": "ಕುರಿಗಳು ಸಾರ್ ಕುರಿಗಳು\nನಾವು ಕುರಿಗಳು ಸಾರ್ ಕುರಿಗಳು",
+    "meaning": "We are sheep, sir, sheep.",
+    "bhavartha": "A satirical take on the herd mentality of society. The poet points out how people blindly follow others without thinking for themselves, much like a flock of sheep.",
+    "audio": "nissar.mp3",
+    "era": "Navya",
+    "category": "Satire",
+    "wordMeanings": {
+      "ಕುರಿಗಳು": "Sheep",
+      "ನಾವು": "We"
+    }
+  },
+  {
+    "title": "Mankuthimmana Kagga - 1",
+    "poet": "D. V. Gundappa",
+    "poem": "ಹುಲ್ಲಾಗು ಬೆಟ್ಟದಡಿ ಮನೆಗೆ ಮಲ್ಲಿಗೆಯಾಗು\nಕಲ್ಲಾಗು ಕಷ್ಟಗಳ ಮಳೆಯ ವಿಧಿ ಸುರಿಯೆ",
+    "meaning": "Be like grass at the foot of the hill, be a jasmine to your home. Be a stone when fate rains difficulties.",
+    "bhavartha": "This verse teaches resilience and humility. One should be humble like grass, spread joy like a jasmine at home, and stand strong like a rock when facing hardships.",
+    "audio": "dvg1.mp3",
+    "era": "Navodaya",
+    "category": "Philosophical",
+    "wordMeanings": {
+      "ಹುಲ್ಲಾಗು": "Be grass",
+      "ಮಲ್ಲಿಗೆಯಾಗು": "Be jasmine",
+      "ಕಲ್ಲಾಗು": "Be stone",
+      "ಮಳೆಯ": "Rain"
+    }
+  },
+  {
+    "title": "Vachana 1",
+    "poet": "Basavanna",
+    "poem": "ಉಳ್ಳವರು ಶಿವಾಲಯವ ಮಾಡುವರು\nನಾನೇನು ಮಾಡಲಿ ಬಡವನಯ್ಯಾ",
+    "meaning": "The rich build temples for Shiva. What shall I, a poor man, do?",
+    "bhavartha": "Basavanna argues against the commercialization of devotion. He states that the body itself is a temple, and true devotion doesn't require grand structures built with wealth.",
+    "audio": "basavanna1.mp3",
+    "era": "12th Century",
+    "category": "Vachana",
+    "wordMeanings": {
+      "ಉಳ್ಳವರು": "Those who have wealth",
+      "ಶಿವಾಲಯವ": "Temple of Shiva",
+      "ಬಡವನಯ್ಯಾ": "Poor man"
+    }
+  },
+  {
+    "title": "Poem 6",
+    "poet": "Various Poets",
+    "poem": "ಇದು ಪದ್ಯ 6 ರ ಸಾಲುಗಳು...\nಸಾಹಿತ್ಯದ ಸೌಂದರ್ಯ",
+    "meaning": "This is the meaning of poem 6.",
+    "bhavartha": "This is the deeper philosophical explanation for poem 6, exploring its themes and context in Kannada literature.",
+    "audio": "audio_6.mp3",
+    "era": "Various",
+    "category": "General",
+    "wordMeanings": {
+      "ಪದ್ಯ": "Poem",
+      "ಸಾಲುಗಳು": "Lines",
+      "ಸೌಂದರ್ಯ": "Beauty"
+    }
+  },
+  {
+    "title": "Poem 7",
+    "poet": "Various Poets",
+    "poem": "ಇದು ಪದ್ಯ 7 ರ ಸಾಲುಗಳು...\nಸಾಹಿತ್ಯದ ಸೌಂದರ್ಯ",
+    "meaning": "This is the meaning of poem 7.",
+    "bhavartha": "This is the deeper philosophical explanation for poem 7, exploring its themes and context in Kannada literature.",
+    "audio": "audio_7.mp3",
+    "era": "Various",
+    "category": "General",
+    "wordMeanings": {
+      "ಪದ್ಯ": "Poem",
+      "ಸಾಲುಗಳು": "Lines",
+      "ಸೌಂದರ್ಯ": "Beauty"
+    }
+  },
+  {
+    "title": "Poem 8",
+    "poet": "Various Poets",
+    "poem": "ಇದು ಪದ್ಯ 8 ರ ಸಾಲುಗಳು...\nಸಾಹಿತ್ಯದ ಸೌಂದರ್ಯ",
+    "meaning": "This is the meaning of poem 8.",
+    "bhavartha": "This is the deeper philosophical explanation for poem 8, exploring its themes and context in Kannada literature.",
+    "audio": "audio_8.mp3",
+    "era": "Various",
+    "category": "General",
+    "wordMeanings": {
+      "ಪದ್ಯ": "Poem",
+      "ಸಾಲುಗಳು": "Lines",
+      "ಸೌಂದರ್ಯ": "Beauty"
+    }
+  },
+  {
+    "title": "Poem 9",
+    "poet": "Various Poets",
+    "poem": "ಇದು ಪದ್ಯ 9 ರ ಸಾಲುಗಳು...\nಸಾಹಿತ್ಯದ ಸೌಂದರ್ಯ",
+    "meaning": "This is the meaning of poem 9.",
+    "bhavartha": "This is the deeper philosophical explanation for poem 9, exploring its themes and context in Kannada literature.",
+    "audio": "audio_9.mp3",
+    "era": "Various",
+    "category": "General",
+    "wordMeanings": {
+      "ಪದ್ಯ": "Poem",
+      "ಸಾಲುಗಳು": "Lines",
+      "ಸೌಂದರ್ಯ": "Beauty"
+    }
+  },
+  {
+    "title": "Poem 10",
+    "poet": "Various Poets",
+    "poem": "ಇದು ಪದ್ಯ 10 ರ ಸಾಲುಗಳು...\nಸಾಹಿತ್ಯದ ಸೌಂದರ್ಯ",
+    "meaning": "This is the meaning of poem 10.",
+    "bhavartha": "This is the deeper philosophical explanation for poem 10, exploring its themes and context in Kannada literature.",
+    "audio": "audio_10.mp3",
+    "era": "Various",
+    "category": "General",
+    "wordMeanings": {
+      "ಪದ್ಯ": "Poem",
+      "ಸಾಲುಗಳು": "Lines",
+      "ಸೌಂದರ್ಯ": "Beauty"
+    }
+  },
+  {
+    "title": "Poem 11",
+    "poet": "Various Poets",
+    "poem": "ಇದು ಪದ್ಯ 11 ರ ಸಾಲುಗಳು...\nಸಾಹಿತ್ಯದ ಸೌಂದರ್ಯ",
+    "meaning": "This is the meaning of poem 11.",
+    "bhavartha": "This is the deeper philosophical explanation for poem 11, exploring its themes and context in Kannada literature.",
+    "audio": "audio_11.mp3",
+    "era": "Various",
+    "category": "General",
+    "wordMeanings": {
+      "ಪದ್ಯ": "Poem",
+      "ಸಾಲುಗಳು": "Lines",
+      "ಸೌಂದರ್ಯ": "Beauty"
+    }
+  },
+  {
+    "title": "Poem 12",
+    "poet": "Various Poets",
+    "poem": "ಇದು ಪದ್ಯ 12 ರ ಸಾಲುಗಳು...\nಸಾಹಿತ್ಯದ ಸೌಂದರ್ಯ",
+    "meaning": "This is the meaning of poem 12.",
+    "bhavartha": "This is the deeper philosophical explanation for poem 12, exploring its themes and context in Kannada literature.",
+    "audio": "audio_12.mp3",
+    "era": "Various",
+    "category": "General",
+    "wordMeanings": {
+      "ಪದ್ಯ": "Poem",
+      "ಸಾಲುಗಳು": "Lines",
+      "ಸೌಂದರ್ಯ": "Beauty"
+    }
+  },
+  {
+    "title": "Poem 13",
+    "poet": "Various Poets",
+    "poem": "ಇದು ಪದ್ಯ 13 ರ ಸಾಲುಗಳು...\nಸಾಹಿತ್ಯದ ಸೌಂದರ್ಯ",
+    "meaning": "This is the meaning of poem 13.",
+    "bhavartha": "This is the deeper philosophical explanation for poem 13, exploring its themes and context in Kannada literature.",
+    "audio": "audio_13.mp3",
+    "era": "Various",
+    "category": "General",
+    "wordMeanings": {
+      "ಪದ್ಯ": "Poem",
+      "ಸಾಲುಗಳು": "Lines",
+      "ಸೌಂದರ್ಯ": "Beauty"
+    }
+  },
+  {
+    "title": "Poem 14",
+    "poet": "Various Poets",
+    "poem": "ಇದು ಪದ್ಯ 14 ರ ಸಾಲುಗಳು...\nಸಾಹಿತ್ಯದ ಸೌಂದರ್ಯ",
+    "meaning": "This is the meaning of poem 14.",
+    "bhavartha": "This is the deeper philosophical explanation for poem 14, exploring its themes and context in Kannada literature.",
+    "audio": "audio_14.mp3",
+    "era": "Various",
+    "category": "General",
+    "wordMeanings": {
+      "ಪದ್ಯ": "Poem",
+      "ಸಾಲುಗಳು": "Lines",
+      "ಸೌಂದರ್ಯ": "Beauty"
+    }
+  },
+  {
+    "title": "Poem 15",
+    "poet": "Various Poets",
+    "poem": "ಇದು ಪದ್ಯ 15 ರ ಸಾಲುಗಳು...\nಸಾಹಿತ್ಯದ ಸೌಂದರ್ಯ",
+    "meaning": "This is the meaning of poem 15.",
+    "bhavartha": "This is the deeper philosophical explanation for poem 15, exploring its themes and context in Kannada literature.",
+    "audio": "audio_15.mp3",
+    "era": "Various",
+    "category": "General",
+    "wordMeanings": {
+      "ಪದ್ಯ": "Poem",
+      "ಸಾಲುಗಳು": "Lines",
+      "ಸೌಂದರ್ಯ": "Beauty"
+    }
+  },
+  {
+    "title": "Poem 16",
+    "poet": "Various Poets",
+    "poem": "ಇದು ಪದ್ಯ 16 ರ ಸಾಲುಗಳು...\nಸಾಹಿತ್ಯದ ಸೌಂದರ್ಯ",
+    "meaning": "This is the meaning of poem 16.",
+    "bhavartha": "This is the deeper philosophical explanation for poem 16, exploring its themes and context in Kannada literature.",
+    "audio": "audio_16.mp3",
+    "era": "Various",
+    "category": "General",
+    "wordMeanings": {
+      "ಪದ್ಯ": "Poem",
+      "ಸಾಲುಗಳು": "Lines",
+      "ಸೌಂದರ್ಯ": "Beauty"
+    }
+  },
+  {
+    "title": "Poem 17",
+    "poet": "Various Poets",
+    "poem": "ಇದು ಪದ್ಯ 17 ರ ಸಾಲುಗಳು...\nಸಾಹಿತ್ಯದ ಸೌಂದರ್ಯ",
+    "meaning": "This is the meaning of poem 17.",
+    "bhavartha": "This is the deeper philosophical explanation for poem 17, exploring its themes and context in Kannada literature.",
+    "audio": "audio_17.mp3",
+    "era": "Various",
+    "category": "General",
+    "wordMeanings": {
+      "ಪದ್ಯ": "Poem",
+      "ಸಾಲುಗಳು": "Lines",
+      "ಸೌಂದರ್ಯ": "Beauty"
+    }
+  },
+  {
+    "title": "Poem 18",
+    "poet": "Various Poets",
+    "poem": "ಇದು ಪದ್ಯ 18 ರ ಸಾಲುಗಳು...\nಸಾಹಿತ್ಯದ ಸೌಂದರ್ಯ",
+    "meaning": "This is the meaning of poem 18.",
+    "bhavartha": "This is the deeper philosophical explanation for poem 18, exploring its themes and context in Kannada literature.",
+    "audio": "audio_18.mp3",
+    "era": "Various",
+    "category": "General",
+    "wordMeanings": {
+      "ಪದ್ಯ": "Poem",
+      "ಸಾಲುಗಳು": "Lines",
+      "ಸೌಂದರ್ಯ": "Beauty"
+    }
+  },
+  {
+    "title": "Poem 19",
+    "poet": "Various Poets",
+    "poem": "ಇದು ಪದ್ಯ 19 ರ ಸಾಲುಗಳು...\nಸಾಹಿತ್ಯದ ಸೌಂದರ್ಯ",
+    "meaning": "This is the meaning of poem 19.",
+    "bhavartha": "This is the deeper philosophical explanation for poem 19, exploring its themes and context in Kannada literature.",
+    "audio": "audio_19.mp3",
+    "era": "Various",
+    "category": "General",
+    "wordMeanings": {
+      "ಪದ್ಯ": "Poem",
+      "ಸಾಲುಗಳು": "Lines",
+      "ಸೌಂದರ್ಯ": "Beauty"
+    }
+  },
+  {
+    "title": "Poem 20",
+    "poet": "Various Poets",
+    "poem": "ಇದು ಪದ್ಯ 20 ರ ಸಾಲುಗಳು...\nಸಾಹಿತ್ಯದ ಸೌಂದರ್ಯ",
+    "meaning": "This is the meaning of poem 20.",
+    "bhavartha": "This is the deeper philosophical explanation for poem 20, exploring its themes and context in Kannada literature.",
+    "audio": "audio_20.mp3",
+    "era": "Various",
+    "category": "General",
+    "wordMeanings": {
+      "ಪದ್ಯ": "Poem",
+      "ಸಾಲುಗಳು": "Lines",
+      "ಸೌಂದರ್ಯ": "Beauty"
+    }
+  },
+  {
+    "title": "Poem 21",
+    "poet": "Various Poets",
+    "poem": "ಇದು ಪದ್ಯ 21 ರ ಸಾಲುಗಳು...\nಸಾಹಿತ್ಯದ ಸೌಂದರ್ಯ",
+    "meaning": "This is the meaning of poem 21.",
+    "bhavartha": "This is the deeper philosophical explanation for poem 21, exploring its themes and context in Kannada literature.",
+    "audio": "audio_21.mp3",
+    "era": "Various",
+    "category": "General",
+    "wordMeanings": {
+      "ಪದ್ಯ": "Poem",
+      "ಸಾಲುಗಳು": "Lines",
+      "ಸೌಂದರ್ಯ": "Beauty"
+    }
+  },
+  {
+    "title": "Poem 22",
+    "poet": "Various Poets",
+    "poem": "ಇದು ಪದ್ಯ 22 ರ ಸಾಲುಗಳು...\nಸಾಹಿತ್ಯದ ಸೌಂದರ್ಯ",
+    "meaning": "This is the meaning of poem 22.",
+    "bhavartha": "This is the deeper philosophical explanation for poem 22, exploring its themes and context in Kannada literature.",
+    "audio": "audio_22.mp3",
+    "era": "Various",
+    "category": "General",
+    "wordMeanings": {
+      "ಪದ್ಯ": "Poem",
+      "ಸಾಲುಗಳು": "Lines",
+      "ಸೌಂದರ್ಯ": "Beauty"
+    }
+  },
+  {
+    "title": "Poem 23",
+    "poet": "Various Poets",
+    "poem": "ಇದು ಪದ್ಯ 23 ರ ಸಾಲುಗಳು...\nಸಾಹಿತ್ಯದ ಸೌಂದರ್ಯ",
+    "meaning": "This is the meaning of poem 23.",
+    "bhavartha": "This is the deeper philosophical explanation for poem 23, exploring its themes and context in Kannada literature.",
+    "audio": "audio_23.mp3",
+    "era": "Various",
+    "category": "General",
+    "wordMeanings": {
+      "ಪದ್ಯ": "Poem",
+      "ಸಾಲುಗಳು": "Lines",
+      "ಸೌಂದರ್ಯ": "Beauty"
+    }
+  },
+  {
+    "title": "Poem 24",
+    "poet": "Various Poets",
+    "poem": "ಇದು ಪದ್ಯ 24 ರ ಸಾಲುಗಳು...\nಸಾಹಿತ್ಯದ ಸೌಂದರ್ಯ",
+    "meaning": "This is the meaning of poem 24.",
+    "bhavartha": "This is the deeper philosophical explanation for poem 24, exploring its themes and context in Kannada literature.",
+    "audio": "audio_24.mp3",
+    "era": "Various",
+    "category": "General",
+    "wordMeanings": {
+      "ಪದ್ಯ": "Poem",
+      "ಸಾಲುಗಳು": "Lines",
+      "ಸೌಂದರ್ಯ": "Beauty"
+    }
+  },
+  {
+    "title": "Poem 25",
+    "poet": "Various Poets",
+    "poem": "ಇದು ಪದ್ಯ 25 ರ ಸಾಲುಗಳು...\nಸಾಹಿತ್ಯದ ಸೌಂದರ್ಯ",
+    "meaning": "This is the meaning of poem 25.",
+    "bhavartha": "This is the deeper philosophical explanation for poem 25, exploring its themes and context in Kannada literature.",
+    "audio": "audio_25.mp3",
+    "era": "Various",
+    "category": "General",
+    "wordMeanings": {
+      "ಪದ್ಯ": "Poem",
+      "ಸಾಲುಗಳು": "Lines",
+      "ಸೌಂದರ್ಯ": "Beauty"
+    }
+  },
+  {
+    "title": "Poem 26",
+    "poet": "Various Poets",
+    "poem": "ಇದು ಪದ್ಯ 26 ರ ಸಾಲುಗಳು...\nಸಾಹಿತ್ಯದ ಸೌಂದರ್ಯ",
+    "meaning": "This is the meaning of poem 26.",
+    "bhavartha": "This is the deeper philosophical explanation for poem 26, exploring its themes and context in Kannada literature.",
+    "audio": "audio_26.mp3",
+    "era": "Various",
+    "category": "General",
+    "wordMeanings": {
+      "ಪದ್ಯ": "Poem",
+      "ಸಾಲುಗಳು": "Lines",
+      "ಸೌಂದರ್ಯ": "Beauty"
+    }
+  },
+  {
+    "title": "Poem 27",
+    "poet": "Various Poets",
+    "poem": "ಇದು ಪದ್ಯ 27 ರ ಸಾಲುಗಳು...\nಸಾಹಿತ್ಯದ ಸೌಂದರ್ಯ",
+    "meaning": "This is the meaning of poem 27.",
+    "bhavartha": "This is the deeper philosophical explanation for poem 27, exploring its themes and context in Kannada literature.",
+    "audio": "audio_27.mp3",
+    "era": "Various",
+    "category": "General",
+    "wordMeanings": {
+      "ಪದ್ಯ": "Poem",
+      "ಸಾಲುಗಳು": "Lines",
+      "ಸೌಂದರ್ಯ": "Beauty"
+    }
+  },
+  {
+    "title": "Poem 28",
+    "poet": "Various Poets",
+    "poem": "ಇದು ಪದ್ಯ 28 ರ ಸಾಲುಗಳು...\nಸಾಹಿತ್ಯದ ಸೌಂದರ್ಯ",
+    "meaning": "This is the meaning of poem 28.",
+    "bhavartha": "This is the deeper philosophical explanation for poem 28, exploring its themes and context in Kannada literature.",
+    "audio": "audio_28.mp3",
+    "era": "Various",
+    "category": "General",
+    "wordMeanings": {
+      "ಪದ್ಯ": "Poem",
+      "ಸಾಲುಗಳು": "Lines",
+      "ಸೌಂದರ್ಯ": "Beauty"
+    }
+  },
+  {
+    "title": "Poem 29",
+    "poet": "Various Poets",
+    "poem": "ಇದು ಪದ್ಯ 29 ರ ಸಾಲುಗಳು...\nಸಾಹಿತ್ಯದ ಸೌಂದರ್ಯ",
+    "meaning": "This is the meaning of poem 29.",
+    "bhavartha": "This is the deeper philosophical explanation for poem 29, exploring its themes and context in Kannada literature.",
+    "audio": "audio_29.mp3",
+    "era": "Various",
+    "category": "General",
+    "wordMeanings": {
+      "ಪದ್ಯ": "Poem",
+      "ಸಾಲುಗಳು": "Lines",
+      "ಸೌಂದರ್ಯ": "Beauty"
+    }
+  },
+  {
+    "title": "Poem 30",
+    "poet": "Various Poets",
+    "poem": "ಇದು ಪದ್ಯ 30 ರ ಸಾಲುಗಳು...\nಸಾಹಿತ್ಯದ ಸೌಂದರ್ಯ",
+    "meaning": "This is the meaning of poem 30.",
+    "bhavartha": "This is the deeper philosophical explanation for poem 30, exploring its themes and context in Kannada literature.",
+    "audio": "audio_30.mp3",
+    "era": "Various",
+    "category": "General",
+    "wordMeanings": {
+      "ಪದ್ಯ": "Poem",
+      "ಸಾಲುಗಳು": "Lines",
+      "ಸೌಂದರ್ಯ": "Beauty"
+    }
+  },
+  {
+    "title": "Poem 31",
+    "poet": "Various Poets",
+    "poem": "ಇದು ಪದ್ಯ 31 ರ ಸಾಲುಗಳು...\nಸಾಹಿತ್ಯದ ಸೌಂದರ್ಯ",
+    "meaning": "This is the meaning of poem 31.",
+    "bhavartha": "This is the deeper philosophical explanation for poem 31, exploring its themes and context in Kannada literature.",
+    "audio": "audio_31.mp3",
+    "era": "Various",
+    "category": "General",
+    "wordMeanings": {
+      "ಪದ್ಯ": "Poem",
+      "ಸಾಲುಗಳು": "Lines",
+      "ಸೌಂದರ್ಯ": "Beauty"
+    }
+  },
+  {
+    "title": "Poem 32",
+    "poet": "Various Poets",
+    "poem": "ಇದು ಪದ್ಯ 32 ರ ಸಾಲುಗಳು...\nಸಾಹಿತ್ಯದ ಸೌಂದರ್ಯ",
+    "meaning": "This is the meaning of poem 32.",
+    "bhavartha": "This is the deeper philosophical explanation for poem 32, exploring its themes and context in Kannada literature.",
+    "audio": "audio_32.mp3",
+    "era": "Various",
+    "category": "General",
+    "wordMeanings": {
+      "ಪದ್ಯ": "Poem",
+      "ಸಾಲುಗಳು": "Lines",
+      "ಸೌಂದರ್ಯ": "Beauty"
+    }
+  },
+  {
+    "title": "Poem 33",
+    "poet": "Various Poets",
+    "poem": "ಇದು ಪದ್ಯ 33 ರ ಸಾಲುಗಳು...\nಸಾಹಿತ್ಯದ ಸೌಂದರ್ಯ",
+    "meaning": "This is the meaning of poem 33.",
+    "bhavartha": "This is the deeper philosophical explanation for poem 33, exploring its themes and context in Kannada literature.",
+    "audio": "audio_33.mp3",
+    "era": "Various",
+    "category": "General",
+    "wordMeanings": {
+      "ಪದ್ಯ": "Poem",
+      "ಸಾಲುಗಳು": "Lines",
+      "ಸೌಂದರ್ಯ": "Beauty"
+    }
+  },
+  {
+    "title": "Poem 34",
+    "poet": "Various Poets",
+    "poem": "ಇದು ಪದ್ಯ 34 ರ ಸಾಲುಗಳು...\nಸಾಹಿತ್ಯದ ಸೌಂದರ್ಯ",
+    "meaning": "This is the meaning of poem 34.",
+    "bhavartha": "This is the deeper philosophical explanation for poem 34, exploring its themes and context in Kannada literature.",
+    "audio": "audio_34.mp3",
+    "era": "Various",
+    "category": "General",
+    "wordMeanings": {
+      "ಪದ್ಯ": "Poem",
+      "ಸಾಲುಗಳು": "Lines",
+      "ಸೌಂದರ್ಯ": "Beauty"
+    }
+  },
+  {
+    "title": "Poem 35",
+    "poet": "Various Poets",
+    "poem": "ಇದು ಪದ್ಯ 35 ರ ಸಾಲುಗಳು...\nಸಾಹಿತ್ಯದ ಸೌಂದರ್ಯ",
+    "meaning": "This is the meaning of poem 35.",
+    "bhavartha": "This is the deeper philosophical explanation for poem 35, exploring its themes and context in Kannada literature.",
+    "audio": "audio_35.mp3",
+    "era": "Various",
+    "category": "General",
+    "wordMeanings": {
+      "ಪದ್ಯ": "Poem",
+      "ಸಾಲುಗಳು": "Lines",
+      "ಸೌಂದರ್ಯ": "Beauty"
+    }
+  },
+  {
+    "title": "Poem 36",
+    "poet": "Various Poets",
+    "poem": "ಇದು ಪದ್ಯ 36 ರ ಸಾಲುಗಳು...\nಸಾಹಿತ್ಯದ ಸೌಂದರ್ಯ",
+    "meaning": "This is the meaning of poem 36.",
+    "bhavartha": "This is the deeper philosophical explanation for poem 36, exploring its themes and context in Kannada literature.",
+    "audio": "audio_36.mp3",
+    "era": "Various",
+    "category": "General",
+    "wordMeanings": {
+      "ಪದ್ಯ": "Poem",
+      "ಸಾಲುಗಳು": "Lines",
+      "ಸೌಂದರ್ಯ": "Beauty"
+    }
+  },
+  {
+    "title": "Poem 37",
+    "poet": "Various Poets",
+    "poem": "ಇದು ಪದ್ಯ 37 ರ ಸಾಲುಗಳು...\nಸಾಹಿತ್ಯದ ಸೌಂದರ್ಯ",
+    "meaning": "This is the meaning of poem 37.",
+    "bhavartha": "This is the deeper philosophical explanation for poem 37, exploring its themes and context in Kannada literature.",
+    "audio": "audio_37.mp3",
+    "era": "Various",
+    "category": "General",
+    "wordMeanings": {
+      "ಪದ್ಯ": "Poem",
+      "ಸಾಲುಗಳು": "Lines",
+      "ಸೌಂದರ್ಯ": "Beauty"
+    }
+  },
+  {
+    "title": "Poem 38",
+    "poet": "Various Poets",
+    "poem": "ಇದು ಪದ್ಯ 38 ರ ಸಾಲುಗಳು...\nಸಾಹಿತ್ಯದ ಸೌಂದರ್ಯ",
+    "meaning": "This is the meaning of poem 38.",
+    "bhavartha": "This is the deeper philosophical explanation for poem 38, exploring its themes and context in Kannada literature.",
+    "audio": "audio_38.mp3",
+    "era": "Various",
+    "category": "General",
+    "wordMeanings": {
+      "ಪದ್ಯ": "Poem",
+      "ಸಾಲುಗಳು": "Lines",
+      "ಸೌಂದರ್ಯ": "Beauty"
+    }
+  },
+  {
+    "title": "Poem 39",
+    "poet": "Various Poets",
+    "poem": "ಇದು ಪದ್ಯ 39 ರ ಸಾಲುಗಳು...\nಸಾಹಿತ್ಯದ ಸೌಂದರ್ಯ",
+    "meaning": "This is the meaning of poem 39.",
+    "bhavartha": "This is the deeper philosophical explanation for poem 39, exploring its themes and context in Kannada literature.",
+    "audio": "audio_39.mp3",
+    "era": "Various",
+    "category": "General",
+    "wordMeanings": {
+      "ಪದ್ಯ": "Poem",
+      "ಸಾಲುಗಳು": "Lines",
+      "ಸೌಂದರ್ಯ": "Beauty"
+    }
+  },
+  {
+    "title": "Poem 40",
+    "poet": "Various Poets",
+    "poem": "ಇದು ಪದ್ಯ 40 ರ ಸಾಲುಗಳು...\nಸಾಹಿತ್ಯದ ಸೌಂದರ್ಯ",
+    "meaning": "This is the meaning of poem 40.",
+    "bhavartha": "This is the deeper philosophical explanation for poem 40, exploring its themes and context in Kannada literature.",
+    "audio": "audio_40.mp3",
+    "era": "Various",
+    "category": "General",
+    "wordMeanings": {
+      "ಪದ್ಯ": "Poem",
+      "ಸಾಲುಗಳು": "Lines",
+      "ಸೌಂದರ್ಯ": "Beauty"
+    }
+  },
+  {
+    "title": "Poem 41",
+    "poet": "Various Poets",
+    "poem": "ಇದು ಪದ್ಯ 41 ರ ಸಾಲುಗಳು...\nಸಾಹಿತ್ಯದ ಸೌಂದರ್ಯ",
+    "meaning": "This is the meaning of poem 41.",
+    "bhavartha": "This is the deeper philosophical explanation for poem 41, exploring its themes and context in Kannada literature.",
+    "audio": "audio_41.mp3",
+    "era": "Various",
+    "category": "General",
+    "wordMeanings": {
+      "ಪದ್ಯ": "Poem",
+      "ಸಾಲುಗಳು": "Lines",
+      "ಸೌಂದರ್ಯ": "Beauty"
+    }
+  },
+  {
+    "title": "Poem 42",
+    "poet": "Various Poets",
+    "poem": "ಇದು ಪದ್ಯ 42 ರ ಸಾಲುಗಳು...\nಸಾಹಿತ್ಯದ ಸೌಂದರ್ಯ",
+    "meaning": "This is the meaning of poem 42.",
+    "bhavartha": "This is the deeper philosophical explanation for poem 42, exploring its themes and context in Kannada literature.",
+    "audio": "audio_42.mp3",
+    "era": "Various",
+    "category": "General",
+    "wordMeanings": {
+      "ಪದ್ಯ": "Poem",
+      "ಸಾಲುಗಳು": "Lines",
+      "ಸೌಂದರ್ಯ": "Beauty"
+    }
+  },
+  {
+    "title": "Poem 43",
+    "poet": "Various Poets",
+    "poem": "ಇದು ಪದ್ಯ 43 ರ ಸಾಲುಗಳು...\nಸಾಹಿತ್ಯದ ಸೌಂದರ್ಯ",
+    "meaning": "This is the meaning of poem 43.",
+    "bhavartha": "This is the deeper philosophical explanation for poem 43, exploring its themes and context in Kannada literature.",
+    "audio": "audio_43.mp3",
+    "era": "Various",
+    "category": "General",
+    "wordMeanings": {
+      "ಪದ್ಯ": "Poem",
+      "ಸಾಲುಗಳು": "Lines",
+      "ಸೌಂದರ್ಯ": "Beauty"
+    }
+  },
+  {
+    "title": "Poem 44",
+    "poet": "Various Poets",
+    "poem": "ಇದು ಪದ್ಯ 44 ರ ಸಾಲುಗಳು...\nಸಾಹಿತ್ಯದ ಸೌಂದರ್ಯ",
+    "meaning": "This is the meaning of poem 44.",
+    "bhavartha": "This is the deeper philosophical explanation for poem 44, exploring its themes and context in Kannada literature.",
+    "audio": "audio_44.mp3",
+    "era": "Various",
+    "category": "General",
+    "wordMeanings": {
+      "ಪದ್ಯ": "Poem",
+      "ಸಾಲುಗಳು": "Lines",
+      "ಸೌಂದರ್ಯ": "Beauty"
+    }
+  },
+  {
+    "title": "Poem 45",
+    "poet": "Various Poets",
+    "poem": "ಇದು ಪದ್ಯ 45 ರ ಸಾಲುಗಳು...\nಸಾಹಿತ್ಯದ ಸೌಂದರ್ಯ",
+    "meaning": "This is the meaning of poem 45.",
+    "bhavartha": "This is the deeper philosophical explanation for poem 45, exploring its themes and context in Kannada literature.",
+    "audio": "audio_45.mp3",
+    "era": "Various",
+    "category": "General",
+    "wordMeanings": {
+      "ಪದ್ಯ": "Poem",
+      "ಸಾಲುಗಳು": "Lines",
+      "ಸೌಂದರ್ಯ": "Beauty"
+    }
+  },
+  {
+    "title": "Poem 46",
+    "poet": "Various Poets",
+    "poem": "ಇದು ಪದ್ಯ 46 ರ ಸಾಲುಗಳು...\nಸಾಹಿತ್ಯದ ಸೌಂದರ್ಯ",
+    "meaning": "This is the meaning of poem 46.",
+    "bhavartha": "This is the deeper philosophical explanation for poem 46, exploring its themes and context in Kannada literature.",
+    "audio": "audio_46.mp3",
+    "era": "Various",
+    "category": "General",
+    "wordMeanings": {
+      "ಪದ್ಯ": "Poem",
+      "ಸಾಲುಗಳು": "Lines",
+      "ಸೌಂದರ್ಯ": "Beauty"
+    }
+  },
+  {
+    "title": "Poem 47",
+    "poet": "Various Poets",
+    "poem": "ಇದು ಪದ್ಯ 47 ರ ಸಾಲುಗಳು...\nಸಾಹಿತ್ಯದ ಸೌಂದರ್ಯ",
+    "meaning": "This is the meaning of poem 47.",
+    "bhavartha": "This is the deeper philosophical explanation for poem 47, exploring its themes and context in Kannada literature.",
+    "audio": "audio_47.mp3",
+    "era": "Various",
+    "category": "General",
+    "wordMeanings": {
+      "ಪದ್ಯ": "Poem",
+      "ಸಾಲುಗಳು": "Lines",
+      "ಸೌಂದರ್ಯ": "Beauty"
+    }
+  },
+  {
+    "title": "Poem 48",
+    "poet": "Various Poets",
+    "poem": "ಇದು ಪದ್ಯ 48 ರ ಸಾಲುಗಳು...\nಸಾಹಿತ್ಯದ ಸೌಂದರ್ಯ",
+    "meaning": "This is the meaning of poem 48.",
+    "bhavartha": "This is the deeper philosophical explanation for poem 48, exploring its themes and context in Kannada literature.",
+    "audio": "audio_48.mp3",
+    "era": "Various",
+    "category": "General",
+    "wordMeanings": {
+      "ಪದ್ಯ": "Poem",
+      "ಸಾಲುಗಳು": "Lines",
+      "ಸೌಂದರ್ಯ": "Beauty"
+    }
+  },
+  {
+    "title": "Poem 49",
+    "poet": "Various Poets",
+    "poem": "ಇದು ಪದ್ಯ 49 ರ ಸಾಲುಗಳು...\nಸಾಹಿತ್ಯದ ಸೌಂದರ್ಯ",
+    "meaning": "This is the meaning of poem 49.",
+    "bhavartha": "This is the deeper philosophical explanation for poem 49, exploring its themes and context in Kannada literature.",
+    "audio": "audio_49.mp3",
+    "era": "Various",
+    "category": "General",
+    "wordMeanings": {
+      "ಪದ್ಯ": "Poem",
+      "ಸಾಲುಗಳು": "Lines",
+      "ಸೌಂದರ್ಯ": "Beauty"
+    }
+  },
+  {
+    "title": "Poem 50",
+    "poet": "Various Poets",
+    "poem": "ಇದು ಪದ್ಯ 50 ರ ಸಾಲುಗಳು...\nಸಾಹಿತ್ಯದ ಸೌಂದರ್ಯ",
+    "meaning": "This is the meaning of poem 50.",
+    "bhavartha": "This is the deeper philosophical explanation for poem 50, exploring its themes and context in Kannada literature.",
+    "audio": "audio_50.mp3",
+    "era": "Various",
+    "category": "General",
+    "wordMeanings": {
+      "ಪದ್ಯ": "Poem",
+      "ಸಾಲುಗಳು": "Lines",
+      "ಸೌಂದರ್ಯ": "Beauty"
+    }
+  },
+  {
+    "title": "Poem 51",
+    "poet": "Various Poets",
+    "poem": "ಇದು ಪದ್ಯ 51 ರ ಸಾಲುಗಳು...\nಸಾಹಿತ್ಯದ ಸೌಂದರ್ಯ",
+    "meaning": "This is the meaning of poem 51.",
+    "bhavartha": "This is the deeper philosophical explanation for poem 51, exploring its themes and context in Kannada literature.",
+    "audio": "audio_51.mp3",
+    "era": "Various",
+    "category": "General",
+    "wordMeanings": {
+      "ಪದ್ಯ": "Poem",
+      "ಸಾಲುಗಳು": "Lines",
+      "ಸೌಂದರ್ಯ": "Beauty"
+    }
+  },
+  {
+    "title": "Poem 52",
+    "poet": "Various Poets",
+    "poem": "ಇದು ಪದ್ಯ 52 ರ ಸಾಲುಗಳು...\nಸಾಹಿತ್ಯದ ಸೌಂದರ್ಯ",
+    "meaning": "This is the meaning of poem 52.",
+    "bhavartha": "This is the deeper philosophical explanation for poem 52, exploring its themes and context in Kannada literature.",
+    "audio": "audio_52.mp3",
+    "era": "Various",
+    "category": "General",
+    "wordMeanings": {
+      "ಪದ್ಯ": "Poem",
+      "ಸಾಲುಗಳು": "Lines",
+      "ಸೌಂದರ್ಯ": "Beauty"
+    }
+  },
+  {
+    "title": "Poem 53",
+    "poet": "Various Poets",
+    "poem": "ಇದು ಪದ್ಯ 53 ರ ಸಾಲುಗಳು...\nಸಾಹಿತ್ಯದ ಸೌಂದರ್ಯ",
+    "meaning": "This is the meaning of poem 53.",
+    "bhavartha": "This is the deeper philosophical explanation for poem 53, exploring its themes and context in Kannada literature.",
+    "audio": "audio_53.mp3",
+    "era": "Various",
+    "category": "General",
+    "wordMeanings": {
+      "ಪದ್ಯ": "Poem",
+      "ಸಾಲುಗಳು": "Lines",
+      "ಸೌಂದರ್ಯ": "Beauty"
+    }
+  },
+  {
+    "title": "Poem 54",
+    "poet": "Various Poets",
+    "poem": "ಇದು ಪದ್ಯ 54 ರ ಸಾಲುಗಳು...\nಸಾಹಿತ್ಯದ ಸೌಂದರ್ಯ",
+    "meaning": "This is the meaning of poem 54.",
+    "bhavartha": "This is the deeper philosophical explanation for poem 54, exploring its themes and context in Kannada literature.",
+    "audio": "audio_54.mp3",
+    "era": "Various",
+    "category": "General",
+    "wordMeanings": {
+      "ಪದ್ಯ": "Poem",
+      "ಸಾಲುಗಳು": "Lines",
+      "ಸೌಂದರ್ಯ": "Beauty"
+    }
+  },
+  {
+    "title": "Poem 55",
+    "poet": "Various Poets",
+    "poem": "ಇದು ಪದ್ಯ 55 ರ ಸಾಲುಗಳು...\nಸಾಹಿತ್ಯದ ಸೌಂದರ್ಯ",
+    "meaning": "This is the meaning of poem 55.",
+    "bhavartha": "This is the deeper philosophical explanation for poem 55, exploring its themes and context in Kannada literature.",
+    "audio": "audio_55.mp3",
+    "era": "Various",
+    "category": "General",
+    "wordMeanings": {
+      "ಪದ್ಯ": "Poem",
+      "ಸಾಲುಗಳು": "Lines",
+      "ಸೌಂದರ್ಯ": "Beauty"
+    }
+  }
+]
